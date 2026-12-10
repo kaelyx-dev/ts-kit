@@ -1,5 +1,11 @@
 # @kaelyx/ts-kit
 
+## 0.10.1
+
+### Patch Changes
+
+- d67e364: Added Two types, OneOf and AtLeastOne for helping concise complex type generation
+
 ## 0.10.0
 
 ### Minor Changes
