@@ -6,11 +6,11 @@
  *
  * @example
  * ```ts
- * const value: AtLeastOne<{ a: number; b: string }> = { a: 1 };
+ * const value: AtLeastOne<{ a: number; b: string }> = { a: 1 }
  * ```
  *
  * @category types
  */
 export type AtLeastOne<T> = {
-  [K in keyof T]: Pick<T, K> & Partial<Omit<T, K>>;
-}[keyof T];
+  [K in keyof T]: Pick<T, K> & Partial<Omit<T, K>>
+}[keyof T]
